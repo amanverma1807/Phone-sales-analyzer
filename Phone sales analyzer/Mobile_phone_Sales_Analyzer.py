@@ -15,7 +15,7 @@ from openpyxl.chart import BarChart,Reference
 
 # reading excel file as input
 
-df = pd.read_excel('C:\\python projects\\pandas practice\\Phone sales analyzer\\sales.xlsx')
+df = pd.read_excel('Phone sales analyzer\\sales.xlsx')
 
 
 # adding new column
@@ -48,7 +48,7 @@ least_sold_phone1 = phone_sales1[phone_sales1 == least_sold_qty1]
 
 # saving file 
 
-df.to_excel('C:\\python projects\\pandas practice\\Phone sales analyzer\\output_folder\\Final_sales_report.xlsx',index=False)
+df.to_excel('Phone sales analyzer\\output_folder\\Final_sales_report.xlsx',index=False)
 
 
 # ---------------------------------------
@@ -57,7 +57,7 @@ df.to_excel('C:\\python projects\\pandas practice\\Phone sales analyzer\\output_
 
 # loading excel file 
 
-wb = load_workbook('C:\\python projects\\pandas practice\\Phone sales analyzer\\output_folder\\Final_sales_report.xlsx')
+wb = load_workbook('Phone sales analyzer\\output_folder\\Final_sales_report.xlsx')
 ws = wb.active
 
 # adding 2 extra rows for additonal headings
@@ -211,4 +211,4 @@ ws.add_chart(chart, "K3")
 
 # saving the adjustments in output file
 
-wb.save('C:\\python projects\\pandas practice\\Phone sales analyzer\\output_folder\\Final_sales_report.xlsx')
+wb.save('Phone sales analyzer\\output_folder\\Final_sales_report.xlsx')
